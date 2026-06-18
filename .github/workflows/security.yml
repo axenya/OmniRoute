@@ -1,0 +1,5 @@
+name: Security
+on: [pull_request]
+jobs:
+  trivy:
+    uses: axenya/actions/.github/workflows/security-scan.yml@v2.1.0
